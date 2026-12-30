@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152f"><meta name="description" content="Aplikasi manajemen CV. CORENETWORK">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>CORENETWORK | Business Suite</title>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">CN</div><div><b>CORENETWORK</b><small>BUSINESS SUITE</small></div></div>
+    <div class="nav-label">MENU UTAMA</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav-item" data-page="profile">◈ <span>Company Profile</span></button>
+      <button class="nav-item" data-page="services">⌘ <span>Layanan</span></button>
+      <button class="nav-item" data-page="portfolio">▣ <span>Portfolio</span></button>
+      <div class="nav-label">OPERASIONAL</div>
+      <button class="nav-item" data-page="clients">♙ <span>Pelanggan</span></button>
+      <button class="nav-item" data-page="projects">◫ <span>Proyek</span></button>
+      <button class="nav-item" data-page="quotes">▤ <span>Penawaran</span></button>
+      <button class="nav-item" data-page="inventory">▧ <span>Inventaris</span></button>
+      <button class="nav-item" data-page="finance">◉ <span>Keuangan</span></button>
+      <button class="nav-item" data-page="reports">▥ <span>Laporan</span></button>
+      <div class="nav-label">PENGATURAN</div>
+      <button class="nav-item" data-page="settings">⚙ <span>Pengaturan</span></button>
+    </nav>
+    <div class="side-foot"><span class="live-dot"></span> Workspace lokal aktif <small>Versi prototipe 1.0</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="hamb" id="hamb">☰</button><div><div class="eyebrow">WORKSPACE / <span id="crumb">DASHBOARD</span></div><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="date" id="today"></span><div class="avatar">OW</div><div><b>Owner</b><small>Administrator</small></div></div></header>
+    <section class="content" id="content"></section>
+    <footer>© 2026 CV. CORENETWORK · Connecting Technology, Building the Future.</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+<script src="app.js"></script>
+</body></html>
