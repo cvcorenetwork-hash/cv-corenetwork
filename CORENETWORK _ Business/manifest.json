@@ -1,9 +1,0 @@
-{
-  "name": "CORENETWORK Business Suite",
-  "short_name": "CORENETWORK",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#07152f",
-  "theme_color": "#07152f",
-  "description": "Aplikasi manajemen CV. CORENETWORK"
-}
